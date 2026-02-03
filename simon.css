@@ -1,0 +1,44 @@
+body {
+  text-align: center;
+  background-color: #181818;
+  color: #FEF2BF;
+  font-family: monospace;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-top: 50px;
+}
+
+.container {
+  margin-top: 50px;
+}
+
+.btn {
+  margin: 20px;
+  width: 150px;
+  height: 150px;
+  border: 10px solid black;
+  border-radius: 20px;
+  display: inline-block;
+  cursor: pointer;
+  opacity: 0.6; /* Dim by default */
+}
+
+/* Button Colors */
+.green { background-color: #00ff00; }
+.red { background-color: #ff0000; }
+.yellow { background-color: #ffff00; }
+.blue { background-color: #0000ff; }
+
+/* Visual Flash Effect */
+.pressed {
+  opacity: 1;
+  box-shadow: 0 0 20px white;
+}
+
+/* Game Over Red Flash */
+.game-over-effect {
+  background-color: red;
+  opacity: 0.8;
+}
